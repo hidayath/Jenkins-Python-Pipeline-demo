@@ -1,4 +1,4 @@
-name: build Python application
+name: build Python app
 on: # multiple triggers when this workflow can run
  workflow_dispatch:  # manually run code
  push:
